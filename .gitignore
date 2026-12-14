@@ -1,0 +1,22 @@
+# Only the app's own source is tracked. Songs, videos, downloads, models and tools stay local.
+/*
+!/.gitignore
+!/README.md
+!/hf.ps1
+!/setup.ps1
+!/app/
+/app/*
+!/app/LyricVideoMaker.py
+!/app/pipeline.py
+!/app/build.py
+!/app/make_logo.py
+!/app/templates.json
+!/app/version.json
+!/app/logo.ico
+!/app/logo.png
+!/app/logo64.png
+!/lyric-video/
+/lyric-video/*
+!/lyric-video/hyperframes.json
+!/lyric-video/package.json
+!/lyric-video/meta.json
